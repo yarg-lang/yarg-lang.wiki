@@ -4,8 +4,8 @@ The language started as lox from [Crafting Interpreters](https://craftinginterpr
 
 I've extended it to:
 
-run on the Raspberry Pi Pico family
-Add some [concurrency ideas](Concurrency)
+  - run on the Raspberry Pi Pico family
+  - Add some [concurrency ideas](Concurrency)
 
 Tools:
 
