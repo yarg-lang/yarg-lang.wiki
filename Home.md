@@ -7,4 +7,7 @@ I've extended it to:
 run on the Raspberry Pi Pico family
 Add some [concurrency ideas](Concurrency)
 
-The port of 'vanilla' clox to the pico can be seen in the [clox-pico](https://github.com/jhmcaleely/clox-pico) repository.
+Tools:
+
+ - clox-pico: The port of 'vanilla' clox to the pico can be seen in the [clox-pico](https://github.com/jhmcaleely/clox-pico) repository.
+ - [littlefs-pico](https://github.com/jhmcaleely/littlefs-pico): A simple port of littlefs to pico, including host uf2 image generation.
