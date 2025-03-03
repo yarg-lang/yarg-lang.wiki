@@ -13,4 +13,4 @@ I've extended it to:
  - [littlefs-pico](https://github.com/jhmcaleely/littlefs-pico): A simple port of littlefs to pico, including host uf2 image generation.
 
 
-[cibook](https://craftinginterpreters.com/)
+[cibook]: https://craftinginterpreters.com/
