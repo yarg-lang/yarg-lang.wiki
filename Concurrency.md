@@ -1,8 +1,8 @@
 The microcontroller I am currently experimenting with (The Raspberry Pi Pico family) has two clear needs for concurrent software execution:
 
-Firstly, it manages hardware and other events via CPU interrupts, which can come at any time. The function run in response will intrude into whatever is currently executing on the CPU.
+  - It manages hardware and other events via CPU interrupts, which can come at any time. The function run in response will intrude into whatever is currently executing on the CPU.
 
-Secondly, it offers two CPU cores, which can both execute instructions at the same time.
+  - It offers two CPU cores, which can both execute instructions at the same time.
 
 The chip contains a boot sequence in ROM, but otherwise offers software the 'bare metal' of the chip. I'm building on the Pico C SDK, which offers a rich C runtime, and extensions to interact with the many peripherals on the chip.
 
@@ -26,4 +26,4 @@ Once created, the routine can be passed to one of three functions to start it:
 
 When the function has been called by resume, yield can be used to suspend the co-routine before a return. resume() can be used to restart immediately after the yield.
 
-A channel is a single value that can be exchanged between routines. send() and receive() block while exchanging the value, and share() and peek() act in a non-blocking fashion. share() and peek() are explicitly intended for use from ISR contexts, where blocking is not allowed. An overflow flag is set if share() is called when a value already exists. Although intended for ISR routines, they can be called anywhere polling is desirable.
+A channel is a single value that can be exchanged between routines. send() and receive() block while exchanging the value, and share() and peek() act in a non-blocking fashion. share() and peek() are explicitly intended for use from ISR contexts, where blocking is not desirable. An overflow flag is set if share() is called when a value already exists. Although intended for ISR routines, they can be called anywhere polling is desirable.
