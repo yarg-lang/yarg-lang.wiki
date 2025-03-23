@@ -5,7 +5,7 @@ yarg-lang is intended as a playground for me to experiment with some dynamic lan
   - [Micropython](https://micropython.org) - for the initial idea of dynamic languages on microcontrollers
   - [Lua](https://www.lua.org) - for single threaded concurrency models
   - [Go](https://go.dev) - for the overall approach to resource consumption and multi-threaded concurrency
-  - Lox - The demonstration language from [Crafting Interpreters][cibook]. The cproto implementation started as the bytecode vm c implementation, clox.
+  - Lox - The demonstration language from [Crafting Interpreters][cibook]. The cyarg implementation started as the bytecode vm c implementation, clox.
 
 ## Status
 
