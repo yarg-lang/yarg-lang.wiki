@@ -1,4 +1,4 @@
-proto-lang is intended as a playground for me to experiment with some dynamic language ideas for [microcontrollers](https://en.wikipedia.org/wiki/Microcontroller).
+yarg-lang is intended as a playground for me to experiment with some dynamic language ideas for [microcontrollers](https://en.wikipedia.org/wiki/Microcontroller).
 
 ## Inspirations
 
@@ -12,7 +12,7 @@ proto-lang is intended as a playground for me to experiment with some dynamic la
 I've currently got sort of working:
 
   - run on the Raspberry Pi Pico family
-  - Host image tool, hostproto
+  - Host image tool, hostyarg
   - Some [concurrency ideas](Concurrency)
   - Some basic HW manipulation (register read/write).
 
