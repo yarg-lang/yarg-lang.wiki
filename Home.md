@@ -19,7 +19,7 @@ I've currently got sort of working:
 
 ## Side Projects
 
-Along the way, I've created separate projects for some of the building blocks, so they are clearly reusable outside of proto-lang:
+Along the way, I've created separate projects for some of the building blocks, so they are clearly reusable outside of yarg-lang:
 
  - [clox-pico](https://github.com/jhmcaleely/clox-pico): A minimal port of clox from [Crafting Interpreters][cibook] to the Pico.
  - [littlefs-pico](https://github.com/jhmcaleely/littlefs-pico): A simple port of littlefs to pico, including host uf2 image generation.
