@@ -1,6 +1,6 @@
 The microcontroller I am currently experimenting with (The Raspberry Pi Pico family) has two clear needs for concurrent software execution:
 
-  - It manages hardware and other events via CPU interrupts, which can come at any time. The function run in response will intrude into whatever is currently executing on the CPU.
+  - It manages hardware and other events via CPU interrupts, which can come at any time. The function run in response will displace into whatever is currently executing on the CPU.
 
   - It offers two CPU cores, which can both execute instructions at the same time.
 
