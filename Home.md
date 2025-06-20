@@ -22,7 +22,10 @@ I've currently got sort of working:
 Along the way, I've created separate projects for some of the building blocks, so they are clearly reusable outside of yarg-lang:
 
  - [clox-pico](https://github.com/jhmcaleely/clox-pico): A minimal port of clox from [Crafting Interpreters][cibook] to the Pico.
+   - Customising Lox for the Pico: A [how-to](clox-pico-howto) and [presentation](clox-pico-pres). Maybe you want to make your own language like Yarg?
  - [littlefs-pico](https://github.com/jhmcaleely/littlefs-pico): A simple port of littlefs to pico, including host uf2 image generation.
 
 
 [cibook]: https://craftinginterpreters.com/
+[clox-pico-howto]: https://transmissionbegins.com/ToT/2025/06/13/customising-the-language-lox-for-the-pico/
+[clox-pico-pres]: https://transmissionbegins.com/ToT/2025/06/13/customising-lox-at-raspberry-pint-london/
