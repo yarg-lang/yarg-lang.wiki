@@ -9,13 +9,13 @@ yarg-lang is intended as a playground for me to experiment with some dynamic lan
 
 ## Status
 
-I've currently got sort of working:
+I've currently got working:
 
-  - run on the Raspberry Pi Pico family
-  - blink manipulates GPIO with Yarg library
+  - run on the Raspberry Pi Pico
   - Host image tool, hostyarg
+  - register read/write, with memory mapped peripherals described as 'structs' of named registers.
   - Some [concurrency ideas](Concurrency)
-  - Some basic HW manipulation (register read/write).
+  - 'hello_led' and 'hello_button' demonstrate hardware access and concurrency.
 
 ## Samples
 
