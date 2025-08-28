@@ -1,0 +1,54 @@
+# `hello_button`
+
+`hello_button` demonstrates how to respond to an interrupt, while continuing to run, or idling until something occurs.
+
+[`yarg\specimen\hello_button.ya'](https://github.com/jhmcaleely/yarg-lang/blob/main/yarg/specimen/hello_button.ya)
+```
+import("gpio");
+
+fun button_routine(gpio, chan) {
+
+    const core = coreNum();
+
+    fun gpio_response() {
+        const events8 = peek(io_bank0.proc[core].ints[gpio >> 0d3]);
+        const events = events8 >> (0d4 * (gpio % 0d8));
+
+        // acknowledge the irq to the peripheral, and signal the requesting routine.
+        gpio_acknowledge_irq(gpio, events);
+        share(chan, events);
+    }
+
+    return make_routine(gpio_response, true);
+}
+
+// intialise a GPIO for an LED.
+const led_io = 0d3;
+gpio_init(led_io);
+gpio_set_direction(led_io, GPIO_OUT);
+
+// set up the response routine as an address we can install in the IRQ peripheral
+const button_io = 0d2;
+var button_channel = make_channel();
+var button_handler_routine = button_routine(button_io, button_channel);
+var button_handler_address = pin(button_handler_routine);
+
+gpio_init(button_io);
+irq_add_shared_handler(IO_IRQ_BANK0, button_handler_address, 0d0);
+
+// enable interrupts for this gpio
+gpio_set_irq_enabled(button_io, GPIO_IRQ_EDGE_FALL | GPIO_IRQ_EDGE_RISE, true);
+irq_set_enabled(IO_IRQ_BANK0, true);
+
+
+while (true) {
+    bool state;
+    var events = receive(button_channel);
+    if (events == GPIO_IRQ_EDGE_FALL) {
+        state = false;
+    } else if (events == GPIO_IRQ_EDGE_RISE) {
+        state = true;
+    }
+    gpio_put(led_io, state);
+}
+```
