@@ -6,7 +6,7 @@ The microcontroller I am currently experimenting with (The Raspberry Pi Pico fam
 
 The chip contains a boot sequence in ROM, but otherwise offers software the 'bare metal' of the chip. I'm building on the Pico C SDK, which offers a rich C runtime, and extensions to interact with the many peripherals on the chip.
 
-Notably not included is an OS, so there is no scheduler or thread concept.
+Notably not included is an OS, so there is no scheduler or the concept of a thread.
 
 I'd like to use a language that supports this concurrency, so that it is easier to reason about it. I'm inspired by:
 
