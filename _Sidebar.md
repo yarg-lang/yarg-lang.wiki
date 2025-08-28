@@ -1,2 +1,2 @@
-* [Yarg Newsletter](https://yarg-lang.dev/notes)
-* [Yarg-Lang.dev](https://yarg-lang.dev/)
+* [Yarg Notes](https://yarg-lang.dev/notes), a project newsletter.
+* [yarg-lang.dev](https://yarg-lang.dev/)
