@@ -21,7 +21,7 @@ I've currently got sort of working:
 
 [`yarg\specimen`](https://github.com/jhmcaleely/yarg-lang/tree/main/yarg/specimen) contains a range of samples of Yarg that demonstrate language features.
 
-Several are annotated in this wiki: [Annotated Samples](Samples)
+Several are annotated in this wiki: [annotated samples](Samples)
 
 ## Side Projects
 
