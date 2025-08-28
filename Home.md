@@ -1,12 +1,5 @@
 yarg-lang is intended as a playground for me to experiment with some dynamic language ideas for [microcontrollers](https://en.wikipedia.org/wiki/Microcontroller).
 
-## Inspirations
-
-  - [Micropython](https://micropython.org) - for the initial idea of dynamic languages on microcontrollers
-  - [Lua](https://www.lua.org) - for single threaded concurrency models
-  - [Go](https://go.dev) - for the overall approach to resource consumption and multi-threaded concurrency
-  - Lox - The demonstration language from [Crafting Interpreters][cibook]. The cyarg implementation started as the bytecode vm c implementation, clox.
-
 ## Status
 
 I've currently got working:
@@ -22,6 +15,13 @@ I've currently got working:
 [`yarg\specimen`](https://github.com/jhmcaleely/yarg-lang/tree/main/yarg/specimen) contains a range of samples of Yarg that demonstrate language features.
 
 Several are annotated in this wiki: [annotated samples](Samples)
+
+## Inspirations
+
+  - [Micropython](https://micropython.org) - for the initial idea of dynamic languages on microcontrollers
+  - [Lua](https://www.lua.org) - for single threaded concurrency models
+  - [Go](https://go.dev) - for the overall approach to resource consumption and multi-threaded concurrency
+  - Lox - The demonstration language from [Crafting Interpreters][cibook]. The cyarg implementation started as the bytecode vm c implementation, clox.
 
 ## Side Projects
 
