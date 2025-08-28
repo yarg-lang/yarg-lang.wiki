@@ -17,6 +17,12 @@ I've currently got sort of working:
   - Some [concurrency ideas](Concurrency)
   - Some basic HW manipulation (register read/write).
 
+## Samples
+
+[`yarg\specimen`](https://github.com/jhmcaleely/yarg-lang/tree/main/yarg/specimen) contains a range of samples of Yarg that demonstrate language features.
+
+Several are annotated in this wiki: [Annotated Samples](Samples)
+
 ## Side Projects
 
 Along the way, I've created separate projects for some of the building blocks, so they are clearly reusable outside of yarg-lang:
