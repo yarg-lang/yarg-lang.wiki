@@ -2,7 +2,7 @@
 
 `hello_button` demonstrates how to respond to an interrupt, while continuing to run, or idling until something occurs.
 
-[`yarg\specimen\hello_button.ya'](https://github.com/jhmcaleely/yarg-lang/blob/main/yarg/specimen/hello_button.ya)
+[`yarg\specimen\hello_button.ya`](https://github.com/jhmcaleely/yarg-lang/blob/main/yarg/specimen/hello_button.ya)
 ```
 import("gpio");
 
