@@ -1,4 +1,6 @@
-yarg-lang is intended as a playground for me to experiment with some dynamic language ideas for [microcontrollers](https://en.wikipedia.org/wiki/Microcontroller).
+yarg-lang is intended as a playground for an experiment with dynamic language ideas for [microcontrollers](https://en.wikipedia.org/wiki/Microcontroller).
+
+Yarg is a dynamic language that supports modern language features like multitasking primitives, closures and a garbage collector. It supports these alongside low level features like documented memory layouts for integer types and operations ('peek' and 'poke') to access peripherals. It is intended to provide the convenience of Python with the low level access of C, so that a Microcontroller project can be completed exclusively in Yarg. Tooling is included to produce images for distribution/production.
 
 ## Status
 
@@ -8,6 +10,8 @@ I've currently got working:
   - Host image tool, hostyarg
   - register read/write, with memory mapped peripherals described as 'structs' of named registers.
   - Some [concurrency ideas](Concurrency)
+  - A [Type system](Types).
+  - The beginnings of a library for Interrupts, GPIO, UART and Timers.
   - 'hello_led' and 'hello_button' demonstrate hardware access and concurrency.
 
 ## Samples
