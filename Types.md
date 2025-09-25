@@ -1,6 +1,8 @@
 # Yarg Types
 
-Yarg tracks types for variables and values (Yarg is 'strongly typed'). Variables are (by default) declared to accept any type, and can have different types assigned to them during their lifetime. This area of the language is under development, in order to add conveniences in the syntax, and optimisations in the implementation.
+Yarg tracks types for variables and values (Yarg is 'strongly typed'). Variables are (by default) declared to accept any type, and can have different types assigned to them during their lifetime. This is the behaviour you might expect coming from Python. Yarg additionally supports types that are documented to match the needs of the platform (such as a 32bit unsigned integer) so that data can be sent to hardware in an expected layout.
+
+Note: This area of the language is under development, in order to add conveniences in the syntax, and optimisations in the implementation.
 
 Yarg's types:
 
