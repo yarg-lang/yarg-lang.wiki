@@ -47,4 +47,6 @@ String will likely join this list, perhaps with multiple possible encodings (asc
 
 The two aggregate types: array and struct can contain members of any type (including 'any'). If they only contain placeable types, then they are in turn placeable, and have a documented in-memory layout. Currently this is the layout provided by the platform's C compiler.
 
+for some types, `pin()`, can be used to get a machine address. In the case of the placeable types, this is the address of the data in memory. In the case of a routine, this is an executable entry point (with C semantics) that can be passed to the interrupt peripheral for IRQ servicing.
+
 Code that provides libraries for general use will use the any type, and allow the compiler/interpreter to optimise as needed. Code that needs to interact with hardware will use the placeable types, so that data exactly matches the expectation of the hardware.
