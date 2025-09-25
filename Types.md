@@ -1,7 +1,48 @@
 # Yarg Types
 
-Yarg tracks types for variables and values. It provides a universal value type  ('any') that can have any type assigned to it. The representation of this type is opaque, and private to the implementation.
+Yarg tracks types for variables and values (Yarg is 'strongly typed'). Variables are (by default) declared to accept any type, and can have different types assigned to them during their lifetime. This area of the language is under development, in order to add conveniences in the syntax, and optimisations in the implementation.
 
-Yarg also provides a range of types whose representation is documented, and designed to be useful on the hardware platform in use. Currently those are: int8, uint8, int16, uint16, int32, uint32, int64, uint64, float64, address.
+Yarg's types:
 
-Composite types (arrays, structs and pointers) have an opaque representation, unless all of their members are from the documented ('placeable') set of types above. In that case, the composite type will also have a documented in-memory representation.
+* any
+* bool
+* float64
+* int8
+* uint8
+* int16
+* uint16
+* int32
+* uint32
+* int64
+* uint64
+* string (utf-8 unicode)
+* address (a 'raw' machine memory address)
+* function
+* class
+* instance of class
+* routine (aka 'coroutine')
+* channel
+* pointer (address + type information)
+* array (currently fixed in size)
+* struct
+
+It is the intention to add an unsized integer type (aka 'bignum') so that sizing is never a concern by default. Also on the todo list are some more aggregate types, likely dynamic arrays, maps and lists.
+
+The actual representation of types is either opaque (and reserved to the language implementation) or documented so that memory layout can be understood and shared with hardware devices. Documented types are known as 'placeable' in the implementation. Currently these are:
+
+* float64
+* int8
+* uint8
+* int16
+* uint16
+* int32
+* uint32
+* int64
+* uint64
+* address
+
+String will likely join this list, perhaps with multiple possible encodings (ascii, utf-8, other...)
+
+The two aggregate types: array and struct can contain members of any type (including 'any'). If they only contain placeable types, then they are in turn placeable, and have a documented in-memory layout. Currently this is the layout provided by the platform's C compiler.
+
+Code that provides libraries for general use will use the any type, and allow the compiler/interpreter to optimise as needed. Code that needs to interact with hardware will use the placeable types, so that data exactly matches the expectation of the hardware.
