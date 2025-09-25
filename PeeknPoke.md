@@ -6,7 +6,7 @@ Yarg has two operations for accessing the memory addresses of peripheral registe
 
 `poke <address>, <value>;`: writes exactly once to the register at the location specified by address. <value> must be in the format expected by the register, e.g. a uint32.
 
-Target microcontrollers for Yarg provide peripheral registers as memory addresses, so at the lowest level, reading and writing them uses the same instructions as general memory. These operations could be represented the same way as assignment to variables in RAM (ie, '=' and regular variable access).
+Target microcontrollers for Yarg provide peripheral registers as memory addresses, so at the lowest level, reading and writing them uses the same instructions as any other location in memory. These operations could be represented the same way as assignment to variables in RAM (ie, '=' and regular variable access).
 
 I want to make these operations prominent in Yarg for two reasons: Firstly, when they are language primitives, their behaviour, or rather the language's behaviour around them, can differ to ordinary reads and writes. This is most important when I consider optimisations, and it can be important that a specific sequence of reads and writes (perhaps with timing constraints too!) are needed to make the hardware work, but might otherwise be optimised away as redundant.
 
