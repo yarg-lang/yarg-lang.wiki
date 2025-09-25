@@ -8,7 +8,7 @@ I've currently got working:
 
   - run on the Raspberry Pi Pico
   - Host image tool, `hostyarg`
-  - register read/write, with memory mapped peripherals described as 'structs' of named registers.
+  - [register read/write](PeeknPoke), with memory mapped peripherals described as 'structs' of named registers.
   - Some [concurrency ideas](Concurrency)
   - A [Type system](Types).
   - The beginnings of a library for Interrupts, GPIO, UART and Timers.
