@@ -11,6 +11,7 @@ And the default representation of this will be a signed 32bit integer.
 `0x` can be used as a prefix to describe a hexadecimal number, which is assumed to be unsigned:
 
 `0xFFFFFFFF` -> 32bit unsigned integer.
+
 `0x1FFFFFFFF` -> 64 bit unsigned integer.
 
 If the number can be respresented in 32 bits, it will be. Otherwise a 64bit unsigned integer will be used. The letters a-f are case insensitive.
@@ -31,6 +32,7 @@ If the number can be respresented in 32 bits, it will be. Otherwise a 64bit unsi
 Floating point numbers are represented as a float64, and are any number with a decimal point:
 
 `0.456` -> 64bit float.
+
 `0.0` -> 64bit float.
 
 Numbers can be converted with an operator that is their type, so `uint8()` will convert a number to an 8bit byte that is an unsigned integer.
