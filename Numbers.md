@@ -26,7 +26,7 @@ If the number can be respresented in 32 bits, it will be. Otherwise a 64bit unsi
 
 `0x`, `0b` and `0d` can be typed in either case (so `0X`, `0B` and `0D` also work).
 
-## Floating point.
+## Floating point
 
 Floating point numbers are represented as a float64, and are any number with a decimal point:
 
