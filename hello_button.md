@@ -12,15 +12,22 @@ This code assumes an LED (and resistor) is connected to GPIO 3, and a button is 
 ```
 import("gpio");
 
+// GPIO pins to use
+const led_io = 0d12;
+const button_io = 0d11;
+
 fun button_routine(gpio, chan) {
 
     const core = coreNum();
 
-    fun gpio_response() {
+    fun gpio_events() {
         const events8 = peek(io_bank0.proc[core].ints[gpio >> 0d3]);
         const events = events8 >> (0d4 * (gpio % 0d8));
+        return events;
+    }
 
-        // acknowledge the irq to the peripheral, and signal the requesting routine.
+    fun gpio_response() {
+        const events = gpio_events();
         gpio_acknowledge_irq(gpio, events);
         share(chan, events);
     }
@@ -29,23 +36,21 @@ fun button_routine(gpio, chan) {
 }
 
 // intialise a GPIO for an LED.
-const led_io = 0d3;
 gpio_init(led_io);
 gpio_set_direction(led_io, GPIO_OUT);
 
 // set up the response routine as an address we can install in the IRQ peripheral
-const button_io = 0d2;
 var button_channel = make_channel();
+
 var button_handler_routine = button_routine(button_io, button_channel);
 var button_handler_address = pin(button_handler_routine);
 
 gpio_init(button_io);
-irq_add_shared_handler(IO_IRQ_BANK0, button_handler_address, 0d0);
+irq_add_shared_handler(io_irq_bank0, button_handler_address, 0d0);
 
 // enable interrupts for this gpio
 gpio_set_irq_enabled(button_io, GPIO_IRQ_EDGE_FALL | GPIO_IRQ_EDGE_RISE, true);
-irq_set_enabled(IO_IRQ_BANK0, true);
-
+irq_set_enabled(io_irq_bank0, true);
 
 while (true) {
     bool state;
@@ -67,6 +72,13 @@ import("gpio");
 Imports a library. The GPIO library also pulls in some lower level libraries.
 
 ```
+// GPIO pins to use
+const led_io = 0d12;
+const button_io = 0d11;
+```
+Sets up constants for the GPIO's we will connect an LED and button to later.
+
+```
 fun button_routine(gpio, chan) {
 ```
 declares a function that will take two parameters. One is intended to be a GPIO number (an integer), and one is a channel (a concurrency primitive).
@@ -77,15 +89,23 @@ declares a function that will take two parameters. One is intended to be a GPIO 
 The library function coreNum() returns 0 or 1, depending on which of the Pico's cores the code is called from. 0 is the default.
 
 ```
-    fun gpio_response() {
+    fun gpio_events() {
 ```
-Within button_routine we can declare a local function, and this one requires no parameters. That makes it acceptable to be installed in response to an interrupt.
+Within button_routine we can declare the first of two local functions. This will perform generic handling of GPIO registers, for the core and gpio we are using.
 
 ```
         const events8 = peek(io_bank0.proc[core].ints[gpio >> 0d3]);
         const events = events8 >> (0d4 * (gpio % 0d8));
 ```
 This function looks up the value of a register (`io_bank0.proc[core].ints[gpio >> 0d3]`) and then shifts the result, if needed to the low 4 bits of events. These values are from a bank of registers, where each GPIO has 4 bits used for signals.
+
+```
+    }
+  
+    fun gpio_response() {
+        const events = gpio_events();
+```
+Another local function, and this one takes no parameters so it can be used directly as an interrupt handler. It first calls the generic handling we created above.
 
 ```
         // acknowledge the irq to the peripheral, and signal the requesting routine.
@@ -119,16 +139,13 @@ closes out button_routine.
 
 ```
 // intialise a GPIO for an LED.
-const led_io = 0d3;
 gpio_init(led_io);
 gpio_set_direction(led_io, GPIO_OUT);
-
-// set up the response routine as an address we can install in the IRQ peripheral
-const button_io = 0d2;
 ```
 These lines declare some constants, and use library functions to set up the GPIO the LED is connected to.
 
 ```
+// set up the response routine as an address we can install in the IRQ peripheral
 var button_channel = make_channel();
 ```
 Create the channel primitive we will use to signal data from the interrupt to the main loop below.
