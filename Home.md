@@ -4,7 +4,7 @@ Yarg is a dynamic language that supports modern language features like multitask
 
 ## Status
 
-I've currently got working:
+We've currently got working:
 
   - run on the Raspberry Pi Pico
   - Host image tool, `hostyarg`
@@ -13,6 +13,7 @@ I've currently got working:
   - A [Type system](Types).
   - The beginnings of a library for Interrupts, GPIO, UART and Timers.
   - 'hello_led' and 'hello_button' demonstrate hardware access and concurrency.
+  - test intrinsics to simulate interrupt behaviour (currently host only)
 
 ## Samples
 
