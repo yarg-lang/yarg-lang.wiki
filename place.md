@@ -6,7 +6,7 @@
 place uint32 @x1F000000 register;
 ```
 
-The name register is now a reference to a uint32 value at the address 0x1f000000. Addresses are an explicit type in Yarg, so the notation @ precedes an address. @x is used to describe a hex value for an address.
+The name `register` is now a reference to a uint32 value at the address 0x1f000000. Addresses are an explicit type in Yarg, so the notation @ precedes an address. @x is used to describe a hex value for an address.
 
 This becomes more interesting when you combine it with struct, which can describe multiple related items in a group:
 
