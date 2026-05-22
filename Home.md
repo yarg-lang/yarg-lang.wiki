@@ -7,9 +7,9 @@ Yarg is a dynamic language that supports modern language features like multitask
 We've currently got working:
 
   - run on the Raspberry Pi Pico
-  - Host image tool, `hostyarg`
+  - Host image tool, `yarg`
   - [register read/write](PeeknPoke), with memory mapped peripherals described as 'structs' of named registers.
-  - Some [concurrency ideas](Concurrency)
+  - [Concurrency primitives](Concurrency)
   - A [Type system](Types).
   - The beginnings of a library for Interrupts, GPIO, UART and Timers.
   - 'hello_led' and 'hello_button' demonstrate hardware access and concurrency.
