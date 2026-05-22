@@ -17,13 +17,15 @@ I believe I need to extend both. Both lack an explicit model for interrupt servi
 
 My objective is to write software that makes use of interrupts to trigger activity, but is otherwise in a low power state. Along the way, I'd like to be able to model co-operatively scheduled concurrent tasks within the language, and make use of both cores for compute when needed. It may be useful to divide the problem domain across cores, with some minimal communication between them.
 
-My initial implementation provides a function 'make_routine' that can create a stack to call functions within. The first argument is the function to call (any function), and the second is a boolean to set if the routine will run in Interrupt context. Eventually, the language runtime will perform additional checks before running code in an interrupt context.
+My initial implementation provides a function 'make_routine' that can create a stack to call functions within.
 
 Once created, the routine can be passed to one of three functions to start it:
- * a native function that installs it as an ISR (timer currently)
+ * a native function that installs it as an ISR (the native function allows ISRs to be shared with C libraries from the pico SDK like WiFi and USB).
  * resume(routine). This calls it directly as a co-routine, returning when the routine completes or calls yield.
  * start(routine). This calls it on core1, completing immediately, and allowing the routine to run in parallel.
 
 When the function has been called by resume, yield can be used to suspend the co-routine before a return. resume() can be used to restart immediately after the yield.
 
 A channel is a single value that can be exchanged between routines. send() and receive() block while exchanging the value, and share() and peek() act in a non-blocking fashion. share() and peek() are explicitly intended for use from ISR contexts, where blocking is not desirable. An overflow flag is set if share() is called when a value already exists. Although intended for ISR routines, they can be called anywhere polling is desirable.
+
+Finally, a sync_group can be created so that several channels can be waited for simultaneously.
