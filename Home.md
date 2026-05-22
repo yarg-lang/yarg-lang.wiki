@@ -6,7 +6,7 @@ As a dynamic language that supports modern language features, Yarg includes mult
 
 We've currently got working:
 
-  - run on the Raspberry Pi Pico
+  - run on the Raspberry Pi Pico or a host PC.
   - Host image tool, `yarg`
   - [register read/write](PeeknPoke), with memory mapped peripherals described as 'structs' of named registers.
   - [Concurrency primitives](Concurrency)
