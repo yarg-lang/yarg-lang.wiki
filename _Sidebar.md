@@ -5,7 +5,7 @@
   * [Place](Place)
   * [pin()](Pin)
   * [Numbers](Numbers)
-  * [Hostyarg](Hostyarg) - aka `yarg`
+  * [`yarg`](Hostyarg)
   * [Annotated Samples](Samples)
 * [Yarg Notes](https://yarg-lang.dev/notes), a project newsletter.
 * [yarg-lang.dev](https://yarg-lang.dev/)
