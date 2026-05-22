@@ -3,6 +3,7 @@
   * [Types](Types)
   * [Peek and Poke](PeeknPoke)
   * [Place](Place)
+  * [pin()](Pin)
   * [Numbers](Numbers)
   * [Annotated Samples](Samples)
 * [Yarg Notes](https://yarg-lang.dev/notes), a project newsletter.
