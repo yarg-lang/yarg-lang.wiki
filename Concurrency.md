@@ -8,7 +8,7 @@ The chip contains a boot sequence in ROM, but otherwise offers software the 'bar
 
 Notably not included is an OS, so there is no scheduler or the concept of a thread.
 
-I'd like to use a language that supports this concurrency, so that it is easier to reason about it. I'm inspired by:
+Yarg is a language that supports this concurrency, so that it is easier to reason about it. I'm inspired by:
 
  - Co-routines, for example those in Lua
  - Go, and it's model of Goroutines & Channels
