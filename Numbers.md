@@ -6,26 +6,24 @@ Number Literals can be supplied directly:
 
 `67`
 
-And the default representation of this will be a signed 32bit integer.
+They are unbounded in size, so `36893488147419103231` would also be a perfectly reasonable literal.
+
 
 `0x` can be used as a prefix to describe a hexadecimal number, which is assumed to be unsigned:
 
-`0xFFFFFFFF` -> 32bit unsigned integer.
+`0xFFFFFFFF` -> unsigned integer.
 
-`0x1FFFFFFFF` -> 64 bit unsigned integer.
 
-If the number can be respresented in 32 bits, it will be. Otherwise a 64bit unsigned integer will be used. The letters a-f are case insensitive.
-
-`0b` can be used to prefix a binary number, which must fit in a 32bit unsigned integer:
+`0b` can be used to prefix a binary number:
 
 `0b0110000`
 
+Integer Numbers have the type `int`.
 
-`0d` ('decimal') can be used to prefix an unsigned integer represented as base 10:
+If you need an integer with a specific size, a set of explicitly sized types are available:
 
-`0d27` -> 27 as a 32bit unsigned integer.
+`int8`, `uint8`, `int16`, `uint16`, `int32`, `uint32`, `int64`, `uint64`
 
-`0x`, `0b` and `0d` can be typed in either case (so `0X`, `0B` and `0D` also work).
 
 ## Floating point
 
@@ -35,6 +33,10 @@ Floating point numbers are represented as a float64, and are any number with a d
 
 `0.0` -> 64bit float.
 
+Currently the type of a float64 is `mfloat64`. m stands for machine, and will be removed in the future.
+
+## Conversion
+
 Numbers can be converted with an operator that is their type, so `uint8()` will convert a number to an 8bit byte that is an unsigned integer.
 
 Operators are:
@@ -43,7 +45,7 @@ Operators are:
 `int16()`, `uint16()`
 `int32()`, `uint32()`
 `int64()`, `uint64()`
-`float64()`
+`mfloat64()`
 
 ## Addresses
 
