@@ -4,7 +4,7 @@ Yarg has two operations for accessing the memory addresses of peripheral registe
 
 `peek(<address>)`: reads exactly once from the register at the location specified by address. Returns the value read, in the same format as the underlying register supplies. For a 32 bit register, this would be uint32.
 
-`poke <address>, <value>;`: writes exactly once to the register at the location specified by address. <value> must be in the format expected by the register, e.g. a uint32.
+`poke <address>, <value>;`: writes exactly once to the register at the location specified by address. <value> must be in a range convertible without loss to the format expected by the register, e.g. a uint32.
 
 Target microcontrollers for Yarg provide peripheral registers as memory addresses, so at the lowest level, reading and writing them uses the same instructions as any other location in memory. These operations could be represented the same way as assignment to variables in RAM (ie, '=' and regular variable access).
 
