@@ -12,6 +12,7 @@ We've currently got working:
   - [Concurrency primitives](Concurrency)
   - A [Type system](Types).
   - The beginnings of a library for Interrupts, GPIO, UART and Timers.
+  - The beginnings of interoperation with C libraries included in the firmware.
   - 'hello_led' and 'hello_button' demonstrate hardware access and concurrency.
   - test intrinsics to simulate interrupt behaviour (currently host only)
 
