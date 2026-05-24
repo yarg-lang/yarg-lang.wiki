@@ -1,5 +1,7 @@
 # Place - typed memory addresses
 
+`place` is intended for two use cases: describing the memory map (especially peripheral registers) of the microcontroller and describing the layout of an in memory buffer. This will be useful for file or packet decoding.
+
 `place` provides a way to attach type information to a memory address:
 
 ```
@@ -25,4 +27,3 @@ place struct {
 
 Here, `registers.another_register` will refer to a uint32 that is located at @x1f000004.
 
-`place` is intended for two use cases: describing the memory map (especially peripheral registers) of the microcontroller and describing the layout of an in memory buffer. This will be useful for file or packet decoding.
