@@ -27,3 +27,14 @@ place struct {
 
 Here, `registers.another_register` will refer to a uint32 that is located at @x1f000004.
 
+When combined with the special feature of [struct](Struct) with placeable fields, where fields can be laid out via offsets into a notional byte array, this makes for a convenient description for a register bank:
+
+```
+place struct {
+  uint32 register1;        // bytes 0x1F000000 - 0x1F000003
+  uint32@8 register2;      // bytes 0x1F000008 - 0x1F00000b
+  uint32[2] seta;          // bytes 0x1F00000c - 0x1F000013
+  uint32@0x18 register3;   // bytes 0x1F000018 - 0x1F00001b
+} @0x1F000000 registers;
+```
+
