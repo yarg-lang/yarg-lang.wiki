@@ -8,6 +8,7 @@ Yarg needs work in these areas to be usable more widely:
 * gc predictability
 * optimisations
 * wfi based sync (ie, off when idle)
+* ';' abolition
 
 Other items
 
