@@ -11,6 +11,8 @@ Yarg needs work in these areas to be usable more widely:
 * ';' abolition
 * rp2350 (pico2) ARM
 * 'rom' images - XIP code from flash memory.
+* clear behaviour on 32 & 64 bit builds (I believe only address should differ in yarg code)
+
 
 Other items
 
@@ -21,3 +23,5 @@ Other items
 * documentation and examples
 * n-core support on host
 * RP2350 (pico2) RISC-V
+* more complete unicode support
+* repl code/compile/run cycle from IDE/host
