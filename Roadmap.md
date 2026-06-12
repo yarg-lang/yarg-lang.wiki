@@ -9,6 +9,7 @@ Yarg needs work in these areas to be usable more widely:
 * optimisations
 * wfi based sync (ie, off when idle)
 * ';' abolition
+* rp2350 (pico2) ARM
 
 Other items
 
@@ -18,3 +19,4 @@ Other items
 * c interop
 * documentation and examples
 * n-core support on host
+* RP2350 (pico2) RISC-V
