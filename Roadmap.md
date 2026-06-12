@@ -1,6 +1,6 @@
 # Roadmap (to 1.0?)
 
-Yarg needs work in these areas to be usable more widely:
+Yarg needs work in these areas to be usable more widely (not in any particular order):
 
 * Error handling in the language
 * struct scope/copying (aka pass by value only?)
