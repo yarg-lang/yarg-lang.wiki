@@ -7,6 +7,7 @@ Yarg needs work in these areas to be usable more widely:
 * struct alignment for non-placed objects
 * gc predictability
 * optimisations
+* wfi based sync (ie, off when idle)
 
 Other items
 
