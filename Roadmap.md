@@ -10,6 +10,7 @@ Yarg needs work in these areas to be usable more widely:
 * wfi based sync (ie, off when idle)
 * ';' abolition
 * rp2350 (pico2) ARM
+* 'rom' images - XIP code from flash memory.
 
 Other items
 
