@@ -14,4 +14,4 @@ Other items
 * a more complete type system
 * continue; break; other customary looping operations
 * c interop
-* 
+* documentation and examples
