@@ -15,3 +15,4 @@ Other items
 * continue; break; other customary looping operations
 * c interop
 * documentation and examples
+* n-core support on host
