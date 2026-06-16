@@ -14,7 +14,7 @@ Yarg needs work in these areas to be usable more widely (not in any particular o
 * clear behaviour on 32 & 64 bit builds (I believe only address should differ in yarg code)
 
 
-Other items
+Other items (after 1.0?)
 
 * namespaces
 * a more complete type system
