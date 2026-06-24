@@ -12,7 +12,7 @@ Yarg needs work in these areas to be usable more widely (not in any particular o
 * rp2350 (pico2) ARM
 * 'rom' images - XIP code from flash memory.
 * clear behaviour on 32 & 64 bit builds (I believe only address should differ in yarg code)
-
+* enough c interop to reuse tcp/ip, WiFi and Bluetooth libraries 
 
 Other items (after 1.0?)
 
