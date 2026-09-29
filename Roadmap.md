@@ -4,7 +4,7 @@ Yarg needs work in these areas to be usable more widely (not in any particular o
 
 * Error handling in the language
 * struct scope/copying (aka pass by value only?)
-* struct alignment for non-placed objects
+* struct alignment for non-placed objects (done)
 * gc predictability
 * optimisations
 * wfi based sync (ie, off when idle)
