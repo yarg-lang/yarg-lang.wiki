@@ -11,7 +11,7 @@ Yarg needs work in these areas to be usable more widely (not in any particular o
 * ';' abolition
 * rp2350 (pico2) ARM
 * enough c interop to reuse tcp/ip, WiFi and Bluetooth libraries 
-* (done) struct scope/copying (aka pass by value only?)
+* (done) struct scope/copying (aka pass by value)
 * (done) clear behaviour on 32 & 64 bit builds (I believe only address should differ in yarg code)
 * (done) struct alignment for non-placed objects
 * (done) 'rom' images - XIP code from flash memory
