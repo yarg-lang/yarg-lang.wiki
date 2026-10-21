@@ -10,6 +10,7 @@ Yarg needs work in these areas to be usable more widely (not in any particular o
 * 'wfi' (wait for interrupt) based sync (ie, off when idle)
 * ';' abolition
 * rp2350 (pico2) ARM
+* bugfixing
 * enough c interop to reuse tcp/ip, WiFi and Bluetooth libraries 
 * (done) struct scope/copying (aka pass by value)
 * (done) clear behaviour on 32 & 64 bit builds (only address literals differ in yarg code)
