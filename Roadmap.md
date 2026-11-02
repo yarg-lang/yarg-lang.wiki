@@ -6,7 +6,7 @@ Yarg needs work in these areas to be usable more widely (not in any particular o
 * gc predictability
 * optimisations
   * (done) reduce allocations in type system
-  * reduce allocations in bigint (int) implementation
+  * (done) reduce allocations in bigint (int) implementation
 * 'wfi' (wait for interrupt) based sync (ie, off when idle)
 * ';' abolition
 * rp2350 (pico2) ARM
