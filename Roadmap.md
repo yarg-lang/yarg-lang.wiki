@@ -22,6 +22,7 @@ Other items (after 1.0?)
 * namespaces
 * a more complete type system
 * continue; break; other customary looping operations
+* defer, for operations as a function returns.
 * c interop
 * documentation and examples
 * n-core support on host
