@@ -6,7 +6,7 @@ Yarg needs work in these areas to be usable more widely (not in any particular o
 * optimisations
   * (done) reduce allocations in type system
   * (done) reduce allocations in bigint (int) implementation
-  * conways-life iterates at reasonable speed
+  * (done) conways-life iterates at reasonable speed
 * 'wfi' (wait for interrupt) based sync (ie, off when idle)
 * ';' abolition
 * rp2350 (pico2) ARM
