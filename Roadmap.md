@@ -4,7 +4,6 @@ Yarg needs work in these areas to be usable more widely (not in any particular o
 
 * gc predictability
 * 'wfi' (wait for interrupt) based sync (ie, off when idle)
-* ';' abolition
 * rp2350 (pico2) ARM
 * bugfixing
 * enough c interop to reuse tcp/ip, WiFi and Bluetooth libraries 
@@ -12,6 +11,7 @@ Yarg needs work in these areas to be usable more widely (not in any particular o
   * (done) reduce allocations in type system
   * (done) reduce allocations in bigint (int) implementation
   * (done) conways-life iterates at reasonable speed
+* (done) ';' abolition
 * (done) Error handling in the language
 * (done) struct scope/copying (aka pass by value)
 * (done) clear behaviour on 32 & 64 bit builds (only address literals differ in yarg code)
