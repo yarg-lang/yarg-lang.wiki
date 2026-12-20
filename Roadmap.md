@@ -4,7 +4,7 @@ Yarg needs work in these areas to be usable more widely (not in any particular o
 
 * gc predictability
 * 'wfi' (wait for interrupt) based sync (ie, off when idle)
-* rp2350 (pico2) ARM
+* rp2350 (pico2) ARM (in progress)
 * bugfixing
 * enough c interop to reuse tcp/ip, WiFi and Bluetooth libraries 
 * optimisations
