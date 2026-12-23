@@ -4,7 +4,7 @@ A traditional hello world for embedded devices is to turn on an LED. There are a
 
 ## Overview
 
-[`hello_led_pico.ya`](https://github.com/yarg-lang/yarg-lang/blob/main/yarg/specimen/hello_led.ya):
+[`hello_led_pico.ya`](https://github.com/yarg-lang/yarg-lang/blob/main/yarg/specimen/hello_led_pico.ya):
 ```
 // the memory locations we need, see rp2040 datasheet: 
 // https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf
